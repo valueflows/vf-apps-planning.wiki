@@ -4,7 +4,7 @@ This is a preliminary discussion of peer-to-peer mutual coordination of [resourc
 
 For the purposes of this discussion, "mutual" and "peer" mean relationships of respect and cooperation between people and organizations who cannot command or order each other to do anything. They can only interact by offers, requests, and agreements.
 
-So one phase of mutual coordination is planning and making agreements on network and resource flow relationships, where people and organizations might agree to become nodes in a P2P economic network.
+So one phase of mutual coordination is [planning](https://github.com/valueflows/vf-apps-planning) and making agreements on network and resource flow relationships, where people and organizations might agree to become nodes in a P2P economic network.
 
 Those agreements may be adhoc, about a particular resource flow, or they may be ongoing, covering many situations that fit into the scope of the agreement.
 
