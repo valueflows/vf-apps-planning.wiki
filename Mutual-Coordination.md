@@ -25,3 +25,5 @@ However, often nodes have ongoing relationships to provide or receive resources 
 Kanban-style signals work best in repetitive environments, where the neighboring nodes transfer the same resources frequently enough that a signal like a card or a labeled totepan would be understood.
 
 Electronic Offer and Request signals might be used more often for adhoc situations that might not be repeated.
+
+See also all the [signals used by capitalist supply chains](https://blog.p2pfoundation.net/how-the-signals-used-by-capitalist-supply-chains-could-serve-a-mutual-coordination-economy/2016/02/10). We can use some of those, and invent new ones.
