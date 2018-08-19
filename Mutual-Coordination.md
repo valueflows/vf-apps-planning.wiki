@@ -6,6 +6,8 @@ For the purposes of this discussion, "mutual" and "peer" mean relationships of r
 
 So one phase of mutual coordination is [planning](https://github.com/valueflows/vf-apps-planning) and making agreements on network and resource flow relationships, where people and organizations might agree to become nodes in a P2P economic network.
 
+Even before any plans are made, [recipes](https://github.com/valueflows/vf-apps-recipes) can be an important coordination signal. When people publish recipes, for example in [open-source hardware design repositories](https://www.ohwr.org/), other people often pick up on them and want to collaborate.
+
 Those agreements may be adhoc, about a particular resource flow, or they may be ongoing, covering many situations that fit into the scope of the agreement.
 
 The agreements, whether adhoc or ongoing, will shape the economic network. 
