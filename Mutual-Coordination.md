@@ -20,7 +20,7 @@ Or some nodes might post [offers](https://www.valueflo.ws/introduction/intents.h
 
 However, often nodes have ongoing relationships to provide or receive resources from neighbors. In that case, the node that wants to receive can send a signal to the providing node for where and when they need the previously-agreed-upon resources.
 
-[Kanbans](https://en.wikipedia.org/wiki/Kanban) are well-known example of such mutual coordination signals. Kanbans are prototypically cards, but do not need to be cards. Another popular example is tote pans, where the receiving node sends a totepan labelled with the resource type and quantity to the providing node, who will fill it and send it back.
+[Kanbans](https://en.wikipedia.org/wiki/Kanban) are well-known example of such mutual coordination signals. Kanbans are prototypically cards, but do not need to be cards. Another popular example is tote pans, where the receiving node sends a totepan labelled with the resource type and quantity to the providing node, who will fill it and send it back.(Note: these are not kanbans like Trello, these are kanbans like the original: signals passed between nodes in a network.)
 
 Kanban-style signals work best in repetitive environments, where the neighboring nodes transfer the same resources frequently enough that a signal like a card or a labeled totepan would be understood.
 
